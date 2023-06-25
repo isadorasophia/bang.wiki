@@ -4,7 +4,7 @@ Welcome to Bang! This is an Entity Component System (or just ECS) as a library t
 - *Modular* architecture
 - Refactoring is cheap
 - "Quarantine" bad parts of your code
-- Performance
+- Performance (depending of your needs and architecture)
 - Clear top view of your systems
 
 ### So how do I use this library?
