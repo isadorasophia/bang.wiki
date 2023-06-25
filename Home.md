@@ -2,16 +2,18 @@
 <img src="https://raw.githubusercontent.com/isadorasophia/bang/main/media/logo-1x-2.png" alt="Murder logo">
 </p>
 
-Welcome to Bang! This is an Entity Component System (or just ECS), a library to support whatever engine you're currently working on. You may notice that, as of today, this lets you break a lot of rules of ECS. This is because, as I was making my engine and game with it, I realized that it's not because you're doing ECS that you have to 100% follow all the rules with it. The whole point is breaking the rules when needed, but keeping a data-driven approach throughout the game.
+Welcome to Bang! This is an Entity Component System (or just ECS), a library to support whatever engine you're currently working on. You may notice that, as of today, this lets you break a lot of rules of ECS.
 
-### What do I get from this?
+As I was making my engine and game with it, I realized that it's not because you're doing ECS that you have to 100% follow all the rules with it. The whole point is breaking the rules when needed, but keeping a data-driven approach throughout the game.
+
+### 📝 What do I get from this?
 - *Modular* architecture
 - Refactoring is cheap
 - "Quarantine" bad parts of your code
 - Performance (depending of your needs and architecture)
 - Clear top view of your systems
 
-### So how do I use this library?
+### 🧠 So how do I use this library?
 
 Basically, when you want to get performance: use ECS as much as you can. This may get bureaucratic and tricky. 
 When you want to be **creative**: use state machines and custom draw components! This is where we break the "ECS" pattern, but it clearly works very well when you want to iterate fast.
