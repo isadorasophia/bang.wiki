@@ -1,4 +1,4 @@
-This is where we not-really-ECS but do things on top of it that let us be _way faster_.
+This is the not-really-ECS part, but may make your game development _way faster_.
 
 ### 🚪 State machines
 A state machine is pretty much a component **with logic**. The actual implementation in the game looks more or less like this:
