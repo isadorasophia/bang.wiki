@@ -1,4 +1,13 @@
-Welcome to Bang! This is an Entity Component System (or just ECS) as a library to support whatever engine you're currently working on. Notice that, as of today, breaks a lot of rules in ECS as well. This is because, as I was making my engine and game with it, I realized that there are a lot of rules and flexibility that you can get with ECS and the "classic" style of making games.
+Welcome to Bang! This is an Entity Component System (or just ECS) as a library to support whatever engine you're currently working on. You may notice that, as of today, this lets you break a lot of rules of ECS. This is because, as I was making my engine and game with it, I realized that it's not because you're doing ECS that you have to 100% follow all the rules with it. The whole point is breaking the rules when needed, but keeping a data-driven approach throughout the game.
+
+### What do I get from this?
+- *Modular* architecture
+- Refactoring is cheap
+- "Quarantine" bad parts of your code
+- Performance
+- Clear top view of your systems
+
+### So how do I use this library?
 
 Basically, when you want to get performance: use ECS as much as you can. This may get bureaucratic and tricky. 
 When you want to be **creative**: use state machines and custom draw components! This is where we break the "ECS" pattern, but it clearly works very well when iterating fast.
