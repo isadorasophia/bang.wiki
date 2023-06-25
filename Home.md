@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/isadorasophia/bang/main/media/logo-8x-2.png" alt="Murder logo">
+<img src="https://raw.githubusercontent.com/isadorasophia/bang/main/media/logo-1x-2.png" alt="Murder logo">
 </p>
 
 Welcome to Bang! This is an Entity Component System (or just ECS), a library to support whatever engine you're currently working on. You may notice that, as of today, this lets you break a lot of rules of ECS. This is because, as I was making my engine and game with it, I realized that it's not because you're doing ECS that you have to 100% follow all the rules with it. The whole point is breaking the rules when needed, but keeping a data-driven approach throughout the game.
