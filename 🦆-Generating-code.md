@@ -14,4 +14,4 @@ The generator that I use for **Murder** works more or less like this:
 </Target>
 ```
 
-...which scans all your assemblies and generate the components information according to metadata.
+...which scans all your assemblies and generate the components information according to metadata into a `<your-game-src>\Generated\EntityExtensions.cs` file.
