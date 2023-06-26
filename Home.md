@@ -20,4 +20,4 @@ When you want to be **creative**: use state machines and custom draw components!
 
 What I end up doing, most of the time, is starting with a state machine and then moving on to a system in ECS. As I get more used to it, I started to realize that ECS is actually even easier to reason with.
 
-As of today, this library let's you break a lot of rules that "classic" ECS would just yell at you. The whole point of this library is letting you experiment things in a lot of different ways, whatever you're most comfortable with. Do you like doing everything event based? We got you. Do you like doing everything super performative and clean? We got you. You just want state machines and forget that ECS was there? It's fine by me.
+As of today, this library let's you break a lot of rules that "classic" ECS would just yell at you. The whole point of this library is letting you experiment things in a lot of different ways, whatever you're most comfortable with. Do you like doing everything event based? We got you. Do you like doing everything super performative and clean? We got you. You just want state machines and forget that ECS was there? That's fine by me.
