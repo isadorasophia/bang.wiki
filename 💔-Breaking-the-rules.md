@@ -59,4 +59,4 @@ public readonly struct AddChildOnInteraction : Interaction
 ### 🧑‍👧‍👦 Families
 This is where ECS libraries are rather obscure about it. We have a family hierarchy, in which entities hold references to other entities (with their id) that are parents or children. A component that will be affected by this hierarchy will inherit from `IParentRelativeComponent`, so Bang can send notifications whenever the parent component was modified.
 
-If a parent gets destroyed, its children also get destroyed. If a child gets destroyed, the parent will no longer reference to them.
+If a parent gets destroyed, its children also get destroyed. If a child gets destroyed, the parent will no longer reference them.
