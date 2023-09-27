@@ -2,16 +2,26 @@ When profiling and looking for areas of improvements, we ended up going for a me
 
 This maps each component to an **index**, used when storing components in your entities, [see example](https://github.com/isadorasophia/neocityexpress/blob/074d314d0893553f76ed0a2e240ae572c59717f3/src/LDGame/Generated/EntityExtensions.cs#L1036C5-L1036C73).
 
-The generator that I use for **Murder** works more or less like this:
+The generator that for **Bang** works by adding a reference to the project with:
 ```csproj
-<!-- Generate files! -->
-<Target Name="GenerateFiles" AfterTargets="PostBuildEvent" Condition="'$(Generated)' != 'true' And '$(Configuration)' == 'Debug' And '$(SkipGenerator)' != true">
-  <Exec Command="$(OutputPath)Generator -buildWithBinaries '$(MSBuildProjectDirectory)' '$(MSBuildProjectDirectory)\$(OutDir)' $(AssemblyName)" Condition="'$(OS)' != 'WINDOWS_NT'" />
-  <Exec Command="$(OutputPath)Generator.exe -buildWithBinaries '$(MSBuildProjectDirectory)' '$(MSBuildProjectDirectory)\$(OutDir)' $(AssemblyName)" Condition="'$(OS)' == 'WINDOWS_NT'" />
+  <ItemGroup>
+    <!-- Bang analyzers and generators! -->
+    <ProjectReference Include="..\..\murder\bang\src\Bang.Analyzers\Bang.Analyzers.csproj">
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <OutputItemType>Analyzer</OutputItemType>
+    </ProjectReference>
 
-  <!-- After generating these files, build the project again with the generated specs. -->
-  <MSBuild Projects="$(MSBuildProjectFile)" Properties="Generated=true" />
-</Target>
+    <ProjectReference Include="..\..\murder\bang\src\Bang.Generator\Bang.Generator.csproj">
+      <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
+      <OutputItemType>Analyzer</OutputItemType>
+    </ProjectReference>
+  </ItemGroup>
 ```
 
-...which scans all your assemblies and generate the components information according to metadata into a `<your-game-src>\Generated\EntityExtensions.cs` file.
+...which scans all your assemblies and generate the components information according to its types into generated files: 
+```
+\<ProjectName>ComponentsLookup.g.cs
+\<ProjectName>ComponentTypes.g.cs
+\<ProjectName>EntityExtensions.g.cs
+\<ProjectName>MessageTypes.g.cs
+```
