@@ -5,12 +5,13 @@ This maps each component to an **index**, used when storing components in your e
 The generator that for **Bang** works by adding a reference to the project with:
 ```csproj
   <ItemGroup>
-    <!-- Bang analyzers and generators! -->
-    <ProjectReference Include="..\..\murder\bang\src\Bang.Analyzers\Bang.Analyzers.csproj">
+    <!-- Pretty analyzers! -->
+    <ProjectReference Condition="'$(Configuration)' == 'Debug'" Include="..\..\murder\bang\src\Bang.Analyzers\Bang.Analyzers.csproj">
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
       <OutputItemType>Analyzer</OutputItemType>
     </ProjectReference>
 
+    <!-- And generators! -->
     <ProjectReference Include="..\..\murder\bang\src\Bang.Generator\Bang.Generator.csproj">
       <ReferenceOutputAssembly>true</ReferenceOutputAssembly>
       <OutputItemType>Analyzer</OutputItemType>
